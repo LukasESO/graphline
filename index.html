@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="GraphLine helps open-source contributors find the signal behind their ecosystem impact."
+    />
+    <title>GraphLine - Open source, rewarded</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="GraphLine home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span>GraphLine</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#who">Who can apply</a>
+        <a href="#impact">Impact</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="button button-small button-dark" href="#apply">Apply now</a>
+    </header>
+
+    <main>
+      <section class="hero" id="apply">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> CLAUDE FOR OPEN SOURCE</p>
+          <h1>Ship.</h1>
+          <p class="hero-lead">
+            6 months of Claude Ultra on us.
+          </p>
+          <p class="hero-body">
+            Open-source contributors keep the ecosystem running.
+            This is our way of saying thank you for all your work.
+          </p>
+          <button class="button button-primary" id="open-application">
+            Apply now
+            <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <div class="graph-panel" aria-label="Open-source impact graph">
+          <div class="graph-toolbar">
+            <div>
+              <span class="status-dot"></span>
+              ecosystem-map
+            </div>
+            <span>LIVE</span>
+          </div>
+          <svg class="impact-graph" viewBox="0 0 620 520" role="img" aria-label="A graph connecting maintainers, packages, pull requests, and communities">
+            <g class="grid-lines">
+              <path d="M0 104H620M0 208H620M0 312H620M0 416H620" />
+              <path d="M104 0V520M208 0V520M312 0V520M416 0V520M520 0V520" />
+            </g>
+            <g class="edges">
+              <path d="M310 260L310 106" />
+              <path d="M310 260L153 186" />
+              <path d="M310 260L478 180" />
+              <path d="M310 260L158 390" />
+              <path d="M310 260L476 382" />
+              <path d="M310 106L153 186" />
+              <path d="M310 106L478 180" />
+              <path d="M153 186L158 390" />
+              <path d="M478 180L476 382" />
+            </g>
+            <g class="nodes">
+              <g class="node node-primary" transform="translate(310 260)">
+                <circle r="45" />
+                <circle r="31" />
+                <text y="-7">YOU</text>
+                <text y="13">MAINTAIN</text>
+              </g>
+              <g class="node" transform="translate(310 106)">
+                <circle r="38" />
+                <text y="-6">100+</text>
+                <text y="14">PACKAGES</text>
+              </g>
+              <g class="node" transform="translate(153 186)">
+                <circle r="36" />
+                <text y="-6">500+</text>
+                <text y="14">DEPENDENTS</text>
+              </g>
+              <g class="node" transform="translate(478 180)">
+                <circle r="36" />
+                <text y="-6">100+</text>
+                <text y="14">MERGES</text>
+              </g>
+              <g class="node" transform="translate(158 390)">
+                <circle r="35" />
+                <text y="-6">20+</text>
+                <text y="14">CONTRIBUTORS</text>
+              </g>
+              <g class="node" transform="translate(476 382)">
+                <circle r="36" />
+                <text y="-6">0.4+</text>
+                <text y="14">CRITICALITY</text>
+              </g>
+            </g>
+          </svg>
+          <div class="graph-caption">
+            <span>IMPACT IS CONNECTED</span>
+            <span>NOT ISOLATED</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="who" id="who">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> ELIGIBILITY</p>
+          <h2>Who should apply</h2>
+        </div>
+        <div class="eligibility-grid">
+          <article class="eligibility-card">
+            <span class="card-index">01</span>
+            <h3>Maintainers and library authors</h3>
+            <p>You maintain packages that others build on.</p>
+            <ul>
+              <li>500+ dependent repositories</li>
+              <li>100+ dependent packages</li>
+              <li>200,000+ combined monthly downloads</li>
+            </ul>
+          </article>
+          <article class="eligibility-card">
+            <span class="card-index">02</span>
+            <h3>Core contributors</h3>
+            <p>You are listed as a committer or maintainer on a recognized foundation or language project.</p>
+            <p class="examples">CPython · Rust · Node.js · CNCF · Linux</p>
+          </article>
+          <article class="eligibility-card">
+            <span class="card-index">03</span>
+            <h3>Active contributors</h3>
+            <p>You have authored 100 or more merged pull requests into repositories you do not own in the last 12 months.</p>
+          </article>
+          <article class="eligibility-card">
+            <span class="card-index">04</span>
+            <h3>Community builders</h3>
+            <p>One of your repositories has welcomed 20 or more unique external contributors with merged pull requests.</p>
+          </article>
+          <article class="eligibility-card">
+            <span class="card-index">05</span>
+            <h3>Critical infrastructure</h3>
+            <p>A repository you maintain has an OpenSSF criticality score of 0.4 or above.</p>
+          </article>
+          <article class="eligibility-card eligibility-card-accent">
+            <span class="card-index">06</span>
+            <h3>Quietly indispensable</h3>
+            <p>Maintaining something the ecosystem quietly depends on? Apply anyway and tell us about it.</p>
+            <button class="text-button" id="open-application-secondary">Tell your story <span>→</span></button>
+          </article>
+        </div>
+      </section>
+
+      <section class="impact" id="impact">
+        <div class="impact-copy">
+          <p class="eyebrow eyebrow-light"><span></span> ONE TOOL, LESS FRICTION</p>
+          <h2>From work<br />to evidence.</h2>
+          <p>GraphLine turns scattered activity into a clear map of the contributions, projects, and people that form your impact.</p>
+        </div>
+        <div class="impact-metrics">
+          <div><strong>6</strong><span>months of Ultra</span></div>
+          <div><strong>1</strong><span>clear application</span></div>
+          <div><strong>∞</strong><span>potential to ship</span></div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> FAQ</p>
+          <h2>A few clear answers</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Do I need to fit one category exactly?<span>+</span></summary>
+            <p>No. If you maintain something the ecosystem depends on, use the application to explain why your work matters.</p>
+          </details>
+          <details>
+            <summary>What counts as ecosystem impact?<span>+</span></summary>
+            <p>It can include maintenance, code contributions, community leadership, package adoption, downloads, or critical infrastructure work.</p>
+          </details>
+          <details>
+            <summary>Is GraphLine an official application service?<span>+</span></summary>
+            <p>This concept demonstrates how to prepare and present an open-source contribution profile. Confirm program terms on the official Anthropic page before applying.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand brand-light" href="#">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span>GraphLine</span>
+      </a>
+      <p>Built for people who keep the ecosystem moving.</p>
+      <a href="#apply">Back to top ↑</a>
+    </footer>
+
+    <dialog class="application-dialog" id="application-dialog">
+      <button class="dialog-close" id="close-dialog" aria-label="Close application form">×</button>
+      <p class="eyebrow"><span></span> START YOUR APPLICATION</p>
+      <h2>Map your impact</h2>
+      <form id="application-form">
+        <label>
+          GitHub profile or repository
+          <input name="profile" type="text" placeholder="@you or github.com/you/project" required />
+        </label>
+        <fieldset>
+          <legend>Which statement best fits?</legend>
+          <label class="check-row"><input type="radio" name="category" value="maintainer" required /> I maintain or author widely used packages</label>
+          <label class="check-row"><input type="radio" name="category" value="core" /> I am a core contributor to a language or foundation project</label>
+          <label class="check-row"><input type="radio" name="category" value="active" /> I merge 100+ external pull requests each year</label>
+          <label class="check-row"><input type="radio" name="category" value="community" /> I build contributor communities</label>
+          <label class="check-row"><input type="radio" name="category" value="infrastructure" /> I maintain critical infrastructure</label>
+        </fieldset>
+        <label>
+          What makes your work indispensable?
+          <textarea name="story" rows="4" placeholder="A few concrete facts, links, or milestones..." required></textarea>
+        </label>
+        <button class="button button-primary" type="submit">Save application draft <span>→</span></button>
+      </form>
+      <p class="draft-status" id="draft-status" role="status"></p>
+    </dialog>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
